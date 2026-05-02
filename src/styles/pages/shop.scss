@@ -1,0 +1,85 @@
+.main-section{
+    .filter--category {
+        display: flex;
+        padding-inline: 20px;
+        justify-content: space-between;
+    .filterCategory--container {
+        text-align: center;
+        margin-top: 9.44rem;
+        margin-bottom: 7.04rem;
+        .filter-image {
+            cursor: pointer;
+            width: fit-content;
+            width: 12.5rem;
+            height: 12.5rem;
+            border: 6px solid $white;
+            border-radius: 50%;
+            // overflow: hidden;
+            padding: 0.5rem;
+            img {
+                width: 100%;
+                height: 100%;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+        }
+        &.active {
+            .filter-image {
+                border-color: $main-color;
+                position: relative;
+                &::after{
+                    content: "\2713";
+                    position: absolute;
+                    width: 3.125rem;
+                    height: 3.125rem;
+                    background-color: $main-color;
+                    border-radius: 50%;
+                    top: -0.5rem;
+                    right: 0.5rem;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 1.5rem;
+
+            
+        }
+            }
+        }
+        span{
+            display: inline-block;
+            margin-top: 2.38rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+    }
+
+}
+.shop--items{
+    display: flex;
+    align-items: center;
+    // justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+    .card{
+        width: calc(100% / 3 - 2.5rem);
+    }
+}
+@media (max-width:1024px){
+    .shop--items{
+        .card{
+             width: calc(100% / 2 - 2.5rem);
+        }
+    }
+
+}
+@media (max-width:768px){
+    .shop--items{
+        .card{
+             width:100%;
+        }
+    }
+
+}
+}
+

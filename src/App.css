@@ -1,0 +1,650 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+.navbar {
+  position: absolute;
+  width: 100%;
+ 
+}
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 3.12rem;
+  padding-block: 2.62rem;
+}
+.navbar .container .logo {
+  width: 70;
+  height: 71;
+  opacity: 1;
+}
+.navbar .container ul {
+  display: none;
+  gap: 49px;
+  align-items: center;
+}
+.navbar .container ul a {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  transition: 0.4s ease-in-out;
+    position: relative;
+ 
+  cursor: pointer;
+}
+.navbar .container ul a.active {
+  color: #fff;
+  display: inline-block;
+  position: relative;
+}
+.navbar .container ul a.active::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background-color: #fff;
+  left: 0;
+  bottom: -1rem;
+}
+.navbar .container ul a:hover {
+  color: #fff;
+  display: inline-block;
+  position: relative;
+  transition: 0.4s ease-in-out;
+}
+.navbar .container ul a:hover::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background-color: #fff;
+  left: 0;
+  bottom: -1rem;
+}
+.navbar .container .nav--icons {
+  display: none;
+  align-items: center;
+  gap: 16px;
+}
+.navbar .container .nav--icons .nav--icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  opacity: 1;
+  border: 1px solid rgb(255, 255, 255);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.4s ease-in-out;
+}
+.navbar .container .nav--icons .nav--icon span {
+  position: absolute;
+  width: 1.5rem;
+  height: 1.5rem;
+  top: -0.5rem;
+  right: -1rem;
+  background-color: rgb(214, 40, 40);
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.navbar .container .nav--icons .nav--icon:hover {
+  background-color: #D62828;
+  border-color: transparent;
+}
+.navbar .container .nav--baricon {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+.navbar .container .nav--baricon > * {
+  width: 38px;
+  height: 0px;
+  opacity: 1;
+  border-width: 3px;
+  border: 3px solid rgb(255, 255, 255);
+  border-radius: 0.6rem;
+  transition: 0.4s ease-in-out;
+}
+.navbar .container .nav--baricon.menu-open {
+  transition: 0.4s ease-in-out;
+}
+.navbar .container .nav--baricon.menu-open > * {
+  position: absolute;
+}
+.navbar .container .nav--baricon.menu-open > *:nth-of-type(1) {
+  transform: rotate(45deg);
+}
+.navbar .container .nav--baricon.menu-open > *:nth-of-type(2) {
+  transform: rotate(-45deg);
+}
+
+@media (min-width: 1024px) {
+  .navbar .container {
+    padding-inline: 4.13rem;
+    padding-block: 4.69rem;
+  }
+  .navbar .container ul,
+  .navbar .container .nav--icons {
+    display: flex;
+  }
+}
+.mobileMenu {
+  width: 100%;
+  height: 100%;
+  background: #1d1d1d;
+  position: fixed;
+  top: -100%;
+  transform: skewY(-5deg);
+  transition: 0.4s ease-in-out;
+  transform-origin: top left;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mobileMenu.active {
+  transform: none;
+  top: 0;
+}
+.mobileMenu ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  line-height: 3;
+}
+.mobileMenu ul a {
+  font-size: 2rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+.mobileMenu ul a.active {
+  color: #fff;
+  display: inline-block;
+  position: relative;
+}
+
+.hero-banner {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.8) 100%), url(../../../../public/assets/Images/Hero-Banner.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: calc(100vh - 5rem);
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero-banner .hero--content {
+  padding-inline: 2rem;
+  width: 100%;
+  margin: auto;
+}
+.hero-banner .hero--content .content h2 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1.56rem;
+}
+.hero-banner .hero--content .content p {
+  font-size: 1.25rem;
+  font-weight: 500;
+  width: 100%;
+  margin: auto;
+}
+.hero-banner .hero--content .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 3.25rem;
+}
+.hero-banner .hero--content .btn a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2.625rem;
+  border-radius: 1.625rem;
+  border: 4px solid rgba(255, 255, 255, 0.4);
+  background: #D62828;
+  width: -moz-fit-content;
+  width: fit-content;
+  font-size: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .hero-banner .hero--content {
+    width: 100%;
+    padding-block: 10rem;
+  }
+  .hero-banner .hero--content .content h2 {
+    font-size: 6rem;
+  }
+  .hero-banner .hero--content .content p {
+    width: 50%;
+  }
+}
+@media (min-width: 1250px) {
+  .hero-banner .hero--content {
+    width: 80%;
+  }
+  .hero-banner .hero--content .content h2 {
+    font-size: 6rem;
+  }
+  .hero-banner .hero--content .content p {
+    width: 50%;
+  }
+}
+.card {
+  width: 100%;
+  height: 597px;
+  background: rgb(29, 29, 29);
+  border-radius: 16px;
+  opacity: 1;
+  padding: 0;
+  align-items: center;
+  position: relative;
+  padding: 20px 15px;
+}
+.card .newBadge {
+  position: absolute;
+  background-color: #D62828;
+  padding: 0.375rem 1.625rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: capitalize;
+  border-radius: 0.4375rem;
+  right: 2rem;
+  top: 0.2rem;
+  font-size: 1.25rem;
+}
+.card .swiper {
+  width: 100%;
+  padding: 20px 0;
+  overflow: visible;
+}
+.card .swiper .swiper-button-next,
+.card .swiper .swiper-button-prev {
+  color: rgb(214, 40, 40);
+  font-size: 18px;
+  width: 35px;
+  height: 35px;
+}
+.card .swiper .swiper-button-next::after,
+.card .swiper .swiper-button-prev::after {
+  font-size: 18px;
+}
+.card .swiper-slide {
+  display: flex;
+  justify-content: center;
+}
+.card .image {
+  width: 100%;
+  height: 250px;
+  border-radius: 16px;
+  opacity: 1;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  background: #2e2e2e;
+}
+.card .image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s ease-in-out;
+}
+.card .price-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 8px;
+}
+.card .price-section .price span {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  color: rgb(214, 40, 40);
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+}
+.card .price-section .rate .no {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgb(255, 255, 255);
+}
+.card .price-section .rate svg {
+  fill: gold;
+  width: 1.45131rem;
+  height: 1.38906rem;
+}
+.card::after {
+  content: "";
+  position: absolute;
+  left: 7.5px;
+  top: 350px;
+  width: calc(100% - 15px);
+  height: 1px;
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.card .text {
+  padding: 30px 0;
+  text-align: center;
+}
+.card .text h2 {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: rgb(255, 255, 255);
+  position: relative;
+}
+.card .text h2::after {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.1);
+  left: 25px;
+  bottom: -2px;
+}
+.card .text h2:hover::after {
+  width: calc(100% - 50px);
+}
+.card .options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.card .options .option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card .options .option svg {
+  font-size: 20px;
+  opacity: 1;
+  color: rgb(214, 40, 40);
+}
+.card .options .option span {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  color: rgb(255, 255, 255);
+}
+.card .btn {
+  display: flex;
+  align-items: center;
+  padding-top: 50px;
+}
+.card .btn button {
+  background: rgb(29, 29, 29);
+  border-radius: 10px;
+  border: 1px solid white;
+  padding: 12px 100px;
+  color: white;
+  margin: auto;
+  cursor: pointer;
+  transition: 0.4s ease-in-out;
+}
+.card .btn button svg {
+  stroke: #D62828;
+  width: 2rem;
+}
+.card .btn button svg path {
+  fill: #D62828;
+}
+.card .btn button svg,
+.card .btn button path {
+  transition: 0.4s ease-in-out;
+}
+.card .btn button:hover {
+  background: #D62828;
+}
+.card .btn button:hover path {
+  fill: #fff;
+  transition: 0.4s ease-in-out;
+}
+.card .btn button.active {
+  background: #D62828;
+}
+.card .btn button.active path {
+  fill: #fff;
+}
+
+.main-section .container {
+  padding-block: 57px;
+}
+.main-section .container .text-content {
+  text-align: center;
+  align-items: center;
+  padding-bottom: 30px;
+}
+.main-section .container .text-content p {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgb(255, 255, 255);
+}
+.main-section .container .text-content h2 {
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgb(255, 255, 255);
+}
+.main-section .container .swiper {
+  overflow: visible;
+}
+.main-section .container .swiper--option {
+  width: 100%;
+  height: 4vh;
+  margin-top: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.main-section .container .swiper--option .swiper--arrows {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+.main-section .container .swiper--option .swiper--arrows .arrow {
+  cursor: pointer;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.4s ease-in-out;
+}
+.main-section .container .swiper--option .swiper--arrows .arrow:hover {
+  background: #D62828;
+  border-color: #D62828;
+}
+.main-section .container .swiper--option .swiper--arrows .arrow svg path {
+  color: white;
+  fill: white;
+}
+.main-section .container .swiper--option .swiper--arrows .swiper-button-disabled {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.main-section .container .swiper--option .swiper--arrows .swiper-button-disabled svg path {
+  fill: rgba(255, 255, 255, 0.4);
+}
+.main-section .container .swiper--option .swiper--progress {
+  width: 80%;
+  height: 5px;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.4);
+}
+.main-section .container .swiper--option .swiper--progress .swiper-scrollbar-drag {
+  background: #D62828;
+  height: 100%;
+}
+@media (min-width: 1024px) {
+  .main-section .mostSelling .swiper--option .swiper--progress {
+    width: 70%;
+  }
+}
+
+.video {
+  margin-top: 6rem;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.8) 100%), url(/public/assets/Images/Hero-Banner.jpg);
+  width: 100%;
+  height: 48.0625rem;
+  border-radius: 1rem;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video .play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 9.375rem;
+  height: 9.375rem;
+  border-radius: 9.375rem;
+  border: 3px solid #fff;
+  cursor: pointer;
+}
+.video .play span {
+  font-size: 2.25rem;
+  font-weight: 400;
+  text-transform: capitalize;
+  transition: 0.4s cubic-bezier(0.39, 0.575, 0.565, 1);
+}
+.video .play:hover {
+  background: #fff;
+  color: #1d1d1d;
+}
+
+@media (min-width: 1250px) {
+  .video {
+    margin-top: 11rem;
+  }
+}
+@keyframes textMotion {
+  0% {
+    transform: translate(0.5rem, 0.5rem);
+  }
+  100% {
+    transform: translate(1rem, 1rem);
+  }
+}
+.breadCrumbs {
+  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.8) 100%), url(../../../../public/assets/Images/747ba988e9e46d6503b1af4251a66afb588478fb.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 1rem;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   z-index: 1;
+   position: relative;
+   pointer-events: auto;
+
+}
+.breadCrumbs .breadCrumbs--text {
+  padding-top: 100px;
+  font-size: 2rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.breadCrumbs a{
+    position: relative;
+z-index: 10;
+
+}
+.breadCrumbs .breadCrumbs--text .page {
+  opacity: 0.5;
+}
+
+@font-face {
+  font-family: "fiber";
+  src: url(./assets/Fonts/fibre-font.otf);
+}
+html {
+  font-size: 12px;
+  overflow-x: hidden;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: url(./assets/Images/darkBg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+h2,
+h3 {
+  font-family: "fiber";
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.container {
+  padding-inline: 10px;
+  padding-block: 17px;
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 16px;
+  }
+  .container {
+    padding-inline: 26px;
+    padding-block: 25px;
+  }
+}/*# sourceMappingURL=App.css.map */

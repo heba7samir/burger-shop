@@ -1,0 +1,27 @@
+.footer {
+    .container {
+        .text {
+            text-align: center;
+            h2 {
+                font-family: Poppins;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 20px;
+                color: white;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-transform: capitalize;
+                span {
+                    font-family: Poppins;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 20px;
+                    color: $main-color;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    text-transform: capitalize;
+                }
+            }
+        }
+    }
+}

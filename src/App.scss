@@ -1,0 +1,61 @@
+// import sass
+@import "./styles/global/variables";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import "./styles/components/navbar/navbar.scss";
+@import "./styles/components/mobileMenu/mobileMenu.scss";
+@import "./styles//components/banner/banner.scss";
+@import "./styles//components/card/card.scss";
+@import "./styles//components/footer/footer.scss";
+@import "./styles/pages/home.scss";
+@import "./styles/pages/Cart/cart.scss";
+@import "./styles/pages/shop.scss";
+@import "./styles/pages/productDetails/ProductDetails.scss";
+@import "./styles/pages/contact/contact.scss";
+@import "./styles/pages/about/about.scss";
+@import "./styles//components//video/video.scss";
+@import "./styles//components//BreadCrumbs/BreadCrumbs.scss";
+@import "./styles//components/loadingPage/loadingPage.scss";
+
+
+// global style
+@font-face {
+    font-family: "fiber";
+    src: url(./assets/Fonts/fibre-font.otf);
+}
+html{
+    font-size: 12px;
+    overflow-x: hidden;
+}
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Poppins", sans-serif;
+    background: url(./assets/Images/darkBg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: $white;
+}
+h2,
+h3 {
+    font-family: "fiber";
+}
+a {
+    text-decoration: none;
+    color: $white;
+}
+.container {
+    padding-inline: 10px;
+    padding-block: 17px;
+}
+@media (min-width: 1024px) {
+    html{
+        font-size: 16px;
+    }
+    .container {
+        padding-inline: 26px;
+        padding-block: 25px;
+    }
+}

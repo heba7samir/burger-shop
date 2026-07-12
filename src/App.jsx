@@ -30,7 +30,11 @@ export const App = () => {
     { path: "shop/:slug", element: <ProductDetails /> },
 
     ]
-  }])
+  }
+  ], {
+    basename: "/burger-shop",
+  }
+  )
   useEffect(() => {
     setIsLoading(true);
     const timer = setTimeout(() => {

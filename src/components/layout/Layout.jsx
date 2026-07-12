@@ -9,9 +9,7 @@ export const Layout = () => {
   return (
     <Fragment>
       <MobileMenu />
-     
       <Navbar />
-
       <Outlet />
       <Footer />
     </Fragment>
